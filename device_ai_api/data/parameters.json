@@ -1,0 +1,99 @@
+{
+  "componentes": {
+    "ram_gb": {
+      "descricao": "Memória RAM",
+      "tipo": "numerico",
+      "unidade": "GB",
+      "minimo_revenda": 4
+    },
+    "armazenamento_gb": {
+      "descricao": "Armazenamento",
+      "tipo": "numerico",
+      "unidade": "GB",
+      "minimo_revenda": 64
+    },
+    "bateria_saude_pct": {
+      "descricao": "Saúde da bateria",
+      "tipo": "numerico",
+      "unidade": "%",
+      "minimo_revenda": 60
+    },
+    "tela_condicao": {
+      "descricao": "Condição da tela",
+      "tipo": "categorico",
+      "opcoes": {
+        "otima": 3,
+        "boa": 2,
+        "ruim": 1,
+        "quebrada": 0
+      },
+      "minimo_revenda": 1
+    },
+    "placa_mae_ok": {
+      "descricao": "Placa-mãe funcional",
+      "tipo": "binario",
+      "opcoes": {
+        "sim": 1,
+        "nao": 0
+      },
+      "minimo_revenda": 1
+    },
+    "processador_geracao": {
+      "descricao": "Geração do processador",
+      "tipo": "numerico",
+      "unidade": "ª geração",
+      "minimo_revenda": 5
+    },
+    "cooler_ok": {
+      "descricao": "Resfriamento OK",
+      "tipo": "binario",
+      "opcoes": {
+        "sim": 1,
+        "nao": 0
+      },
+      "minimo_revenda": 1
+    },
+    "teclado_ok": {
+      "descricao": "Teclado funcional",
+      "tipo": "binario",
+      "opcoes": {
+        "sim": 1,
+        "nao": 0
+      },
+      "minimo_revenda": 1
+    },
+    "condicao_geral": {
+      "descricao": "Condição geral do chassi",
+      "tipo": "categorico",
+      "opcoes": {
+        "otima": 3,
+        "boa": 2,
+        "ruim": 1,
+        "pessima": 0
+      },
+      "minimo_revenda": 1
+    },
+    "idade_anos": {
+      "descricao": "Idade do aparelho",
+      "tipo": "numerico",
+      "unidade": "anos",
+      "maximo_revenda": 8
+    }
+  },
+  "pesos": {
+    "placa_mae_ok": 3.0,
+    "tela_condicao": 2.0,
+    "bateria_saude_pct": 1.5,
+    "ram_gb": 1.5,
+    "processador_geracao": 1.5,
+    "armazenamento_gb": 1.0,
+    "cooler_ok": 1.0,
+    "condicao_geral": 1.2,
+    "teclado_ok": 0.8,
+    "idade_anos": 1.0
+  },
+  "regras_eliminatorias": {
+    "placa_mae_ok": 0,
+    "tela_condicao": 0
+  }
+}

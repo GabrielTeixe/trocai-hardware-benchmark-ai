@@ -1,0 +1,23 @@
+artifact_path: "file:C:/Users/Gabriel Teixeira/OneDrive/\xC1rea de Trabalho/Faculdade\
+  \ Programa\xE7\xE3o/IA Classifica\xE7\xE3o PI/device_ai_api/mlruns/1/models/m-03bb0757030644d992c50cc455da9a7a/artifacts"
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.12
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.11.1
+model_id: m-03bb0757030644d992c50cc455da9a7a
+model_size_bytes: 207887
+model_uuid: m-03bb0757030644d992c50cc455da9a7a
+prompts: null
+run_id: e97f902778ae4d48b75eab5b75b7f777
+utc_time_created: '2026-05-12 02:27:45.150904'
